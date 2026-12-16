@@ -1,15 +1,9 @@
 {
-  "generatedAt": "2026-12-16T09:11:23.709Z",
-  "checked": true,
-  "total": 1,
+  "generatedAt": "2026-12-16T11:32:16.379Z",
+  "checked": false,
+  "total": 0,
   "alive": 0,
-  "dead": 1,
+  "dead": 0,
   "aliveList": [],
-  "deadList": [
-    {
-      "name": "我的自建媒体库",
-      "api": "http://127.0.0.1:19999/api.php/provide/vod/",
-      "reason": "fetch failed"
-    }
-  ]
+  "deadList": []
 }

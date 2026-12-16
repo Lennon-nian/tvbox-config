@@ -1,9 +1,16 @@
 {
   "spider": "",
-  "wallpaper": "https://YOUR-DOMAIN.com/tvbox/wallpaper.jpg",
-  "logo": "https://YOUR-DOMAIN.com/tvbox/logo.png",
+  "wallpaper": "",
+  "logo": "",
   "sites": [],
-  "lives": [],
+  "lives": [
+    {
+      "name": "自建直播源",
+      "type": 0,
+      "url": "http://47.110.138.3:8088/m3u",
+      "playerType": 1
+    }
+  ],
   "parses": [],
   "flags": [
     "youku",

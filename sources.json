@@ -2,11 +2,11 @@
   "_comment": "源注册表 —— 你只需要维护这个文件。把 api 换成你自己有权使用的资源站点接口。",
   "version": "1.0",
   "spider": {
-    "url": "https://YOUR-DOMAIN.com/tvbox/spider.jar",
+    "url": "",
     "md5": ""
   },
-  "wallpaper": "https://YOUR-DOMAIN.com/tvbox/wallpaper.jpg",
-  "logo": "https://YOUR-DOMAIN.com/tvbox/logo.png",
+  "wallpaper": "",
+  "logo": "",
   "sites": [
     {
       "name": "我的自建媒体库",
@@ -18,7 +18,7 @@
         "自建",
         "自有版权"
       ],
-      "enabled": true
+      "enabled": false
     },
     {
       "name": "示例源A（替换为你的自有源后再启用）",
@@ -56,9 +56,9 @@
     {
       "name": "自建直播源",
       "type": 0,
-      "url": "https://YOUR-DOMAIN.com/tvbox/live.m3u",
+      "url": "http://47.110.138.3:8088/m3u",
       "playerType": 1,
-      "enabled": false
+      "enabled": true
     }
   ],
   "parses": [
